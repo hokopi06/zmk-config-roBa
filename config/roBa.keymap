@@ -68,6 +68,16 @@
             bindings = <&kp LC(X)>;
             key-positions = <17 18>;
         };
+
+        tolayer6 {
+            bindings = <&tog 6>;
+            key-positions = <42 33>;
+        };
+
+        todefault {
+            bindings = <&to 0>;
+            key-positions = <0 10>;
+        };
     };
 
     macros {
